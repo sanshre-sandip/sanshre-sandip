@@ -3,7 +3,7 @@
   <h1>
     Hello! 
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px">  
-    <br>I'm <strong>Sandip Shrestha</strong>
+    <br>I'm <strong>SanShre</strong>
   </h1>
   <p><i>Web Developer | AI/ML Engineer | Student @ PU</i></p>
   <p>🚀 Actively taking part in cross border hackathons<p>
